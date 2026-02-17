@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" font-family="'Segoe UI', sans-serif">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1628;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a2744;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#2E86C1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1B4F72;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#27AE60;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1E8449;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E67E22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#CA6F1E;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#8E44AD;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#6C3483;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0392B;stop-opacity:1" />
+    </linearGradient>
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="2" stdDeviation="4" flood-color="#000" flood-opacity="0.3"/>
+    </filter>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="900" fill="url(#bgGrad)"/>
+  
+  <!-- Grid pattern -->
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-width="0.3" opacity="0.05"/>
+  </pattern>
+  <rect width="1200" height="900" fill="url(#grid)"/>
+
+  <!-- Title -->
+  <text x="600" y="45" text-anchor="middle" fill="#ffffff" font-size="26" font-weight="bold" letter-spacing="2">NPS ONBOARD</text>
+  <text x="600" y="68" text-anchor="middle" fill="#5DADE2" font-size="13" letter-spacing="3">SYSTEM ARCHITECTURE</text>
+  <line x1="450" y1="78" x2="750" y2="78" stroke="#2E86C1" stroke-width="1.5" opacity="0.6"/>
+
+  <!-- ===== LAYER 1: USER LAYER ===== -->
+  <text x="50" y="115" fill="#5DADE2" font-size="11" font-weight="bold" letter-spacing="2">PRESENTATION LAYER</text>
+  
+  <!-- Mobile User -->
+  <rect x="70" y="130" width="150" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="145" y="158" text-anchor="middle" fill="#fff" font-size="20">📱</text>
+  <text x="145" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Mobile PWA</text>
+  <text x="145" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">React.js | Voice Input</text>
+
+  <!-- Web User -->
+  <rect x="250" y="130" width="150" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="325" y="158" text-anchor="middle" fill="#fff" font-size="20">💻</text>
+  <text x="325" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Web Browser</text>
+  <text x="325" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">Responsive UI</text>
+
+  <!-- Multilingual -->
+  <rect x="430" y="130" width="150" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="505" y="158" text-anchor="middle" fill="#fff" font-size="20">🗣️</text>
+  <text x="505" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">10+ Languages</text>
+  <text x="505" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">i18next | Voice STT</text>
+
+  <!-- Gig Worker Mode -->
+  <rect x="610" y="130" width="150" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="685" y="158" text-anchor="middle" fill="#fff" font-size="20">🛵</text>
+  <text x="685" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Gig Worker Mode</text>
+  <text x="685" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">Simplified Flow</text>
+
+  <!-- Conversational UI -->
+  <rect x="790" y="130" width="150" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="865" y="158" text-anchor="middle" fill="#fff" font-size="20">💬</text>
+  <text x="865" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Guided Onboarding</text>
+  <text x="865" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">Step-by-Step Chat UI</text>
+
+  <!-- Progress indicator -->
+  <rect x="970" y="130" width="160" height="70" rx="10" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="1050" y="158" text-anchor="middle" fill="#fff" font-size="20">📊</text>
+  <text x="1050" y="178" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Progress Tracker</text>
+  <text x="1050" y="192" text-anchor="middle" fill="#AED6F1" font-size="9">Visual Status Bar</text>
+
+  <!-- Arrow down -->
+  <line x1="500" y1="205" x2="500" y2="235" stroke="#5DADE2" stroke-width="2" marker-end="url(#arrowBlue)"/>
+  <polygon points="495,232 505,232 500,242" fill="#5DADE2"/>
+
+  <!-- ===== LAYER 2: API GATEWAY ===== -->
+  <text x="50" y="260" fill="#F39C12" font-size="11" font-weight="bold" letter-spacing="2">API GATEWAY LAYER</text>
+
+  <rect x="70" y="275" width="1060" height="65" rx="12" fill="url(#orangeGrad)" filter="url(#shadow)" opacity="0.95"/>
+  <text x="600" y="300" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">Express.js API Gateway</text>
+  <text x="600" y="320" text-anchor="middle" fill="#FDEBD0" font-size="11">Authentication | Rate Limiting | Request Routing | JWT Validation | Consent Management | Audit Logging</text>
+  
+  <!-- Arrow down -->
+  <polygon points="495,345 505,345 500,355" fill="#F39C12"/>
+
+  <!-- ===== LAYER 3: BUSINESS LOGIC ===== -->
+  <text x="50" y="375" fill="#27AE60" font-size="11" font-weight="bold" letter-spacing="2">BUSINESS LOGIC LAYER</text>
+
+  <!-- Onboarding Engine -->
+  <rect x="70" y="390" width="200" height="80" rx="10" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="170" y="418" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Onboarding Engine</text>
+  <text x="170" y="436" text-anchor="middle" fill="#D5F5E3" font-size="10">Flow Orchestration</text>
+  <text x="170" y="450" text-anchor="middle" fill="#D5F5E3" font-size="10">Form Validation</text>
+
+  <!-- KYC Router -->
+  <rect x="290" y="390" width="200" height="80" rx="10" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="390" y="418" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">KYC Routing Engine</text>
+  <text x="390" y="436" text-anchor="middle" fill="#D5F5E3" font-size="10">Smart Path Selection</text>
+  <text x="390" y="450" text-anchor="middle" fill="#D5F5E3" font-size="10">Auto Fallback Logic</text>
+
+  <!-- Error Handler -->
+  <rect x="510" y="390" width="200" height="80" rx="10" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="610" y="418" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Error Prevention</text>
+  <text x="610" y="436" text-anchor="middle" fill="#D5F5E3" font-size="10">Real-time Validation</text>
+  <text x="610" y="450" text-anchor="middle" fill="#D5F5E3" font-size="10">Plain Language Errors</text>
+
+  <!-- Contribution Manager -->
+  <rect x="730" y="390" width="200" height="80" rx="10" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="830" y="418" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Contribution Setup</text>
+  <text x="830" y="436" text-anchor="middle" fill="#D5F5E3" font-size="10">UPI Auto-Debit</text>
+  <text x="830" y="450" text-anchor="middle" fill="#D5F5E3" font-size="10">Micro-Contributions</text>
+
+  <!-- Voice Processor -->
+  <rect x="950" y="390" width="180" height="80" rx="10" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="1040" y="418" text-anchor="middle" fill="#fff" font-size="13" font-weight="bold">Voice Processor</text>
+  <text x="1040" y="436" text-anchor="middle" fill="#D5F5E3" font-size="10">Whisper STT</text>
+  <text x="1040" y="450" text-anchor="middle" fill="#D5F5E3" font-size="10">Google Cloud TTS</text>
+
+  <!-- Arrow down -->
+  <polygon points="495,475 505,475 500,485" fill="#27AE60"/>
+
+  <!-- ===== LAYER 4: INTEGRATION ===== -->
+  <text x="50" y="505" fill="#8E44AD" font-size="11" font-weight="bold" letter-spacing="2">INTEGRATION LAYER (UNIFIED ADAPTERS)</text>
+
+  <rect x="70" y="520" width="1060" height="65" rx="12" fill="url(#purpleGrad)" filter="url(#shadow)" opacity="0.95"/>
+  <text x="600" y="545" text-anchor="middle" fill="#fff" font-size="15" font-weight="bold">Unified NPS Integration Middleware</text>
+  <text x="600" y="565" text-anchor="middle" fill="#D7BDE2" font-size="11">CRA Adapter (Protean + CAMS) | PF Connector | PoP Gateway | UIDAI Bridge | DigiLocker Client | UPI Interface</text>
+
+  <!-- Arrow down -->
+  <polygon points="495,590 505,590 500,600" fill="#8E44AD"/>
+
+  <!-- ===== LAYER 5: EXTERNAL SERVICES ===== -->
+  <text x="50" y="620" fill="#E74C3C" font-size="11" font-weight="bold" letter-spacing="2">EXTERNAL NPS ECOSYSTEM</text>
+
+  <!-- CRA Protean -->
+  <rect x="70" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="142" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">CRA Protean</text>
+  <text x="142" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">PRAN Generation</text>
+  <text x="142" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Record Keeping</text>
+
+  <!-- CRA CAMS -->
+  <rect x="230" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="302" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">CRA CAMS</text>
+  <text x="302" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">PRAN Generation</text>
+  <text x="302" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Record Keeping</text>
+
+  <!-- Pension Funds -->
+  <rect x="390" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="462" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">Pension Funds</text>
+  <text x="462" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">SBI, LIC, HDFC</text>
+  <text x="462" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">UTI, Kotak, Axis</text>
+
+  <!-- Aadhaar -->
+  <rect x="550" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="622" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">UIDAI Aadhaar</text>
+  <text x="622" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">OTP e-KYC</text>
+  <text x="622" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Biometric Auth</text>
+
+  <!-- DigiLocker -->
+  <rect x="710" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="782" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">DigiLocker</text>
+  <text x="782" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">Document Pull</text>
+  <text x="782" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Verified KYC Docs</text>
+
+  <!-- UPI / Banks -->
+  <rect x="870" y="635" width="145" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="942" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">UPI / Banks</text>
+  <text x="942" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">Payments</text>
+  <text x="942" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Auto-Debit Mandate</text>
+
+  <!-- CKYC -->
+  <rect x="1030" y="635" width="100" height="70" rx="8" fill="url(#redGrad)" filter="url(#shadow)"/>
+  <text x="1080" y="663" text-anchor="middle" fill="#fff" font-size="11" font-weight="bold">CKYC</text>
+  <text x="1080" y="680" text-anchor="middle" fill="#FADBD8" font-size="9">Central KYC</text>
+  <text x="1080" y="693" text-anchor="middle" fill="#FADBD8" font-size="9">Registry</text>
+
+  <!-- ===== LAYER 6: DATA ===== -->
+  <text x="50" y="740" fill="#5DADE2" font-size="11" font-weight="bold" letter-spacing="2">DATA & SECURITY LAYER</text>
+
+  <!-- PostgreSQL -->
+  <rect x="70" y="755" width="200" height="60" rx="10" fill="#1a3a5c" stroke="#2E86C1" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="170" y="780" text-anchor="middle" fill="#5DADE2" font-size="12" font-weight="bold">PostgreSQL</text>
+  <text x="170" y="798" text-anchor="middle" fill="#AED6F1" font-size="10">Subscriber Data | KYC Records</text>
+
+  <!-- Redis -->
+  <rect x="290" y="755" width="200" height="60" rx="10" fill="#1a3a5c" stroke="#E74C3C" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="390" y="780" text-anchor="middle" fill="#E74C3C" font-size="12" font-weight="bold">Redis</text>
+  <text x="390" y="798" text-anchor="middle" fill="#FADBD8" font-size="10">Sessions | Cache | Rate Limits</text>
+
+  <!-- Encryption -->
+  <rect x="510" y="755" width="200" height="60" rx="10" fill="#1a3a5c" stroke="#F39C12" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="610" y="780" text-anchor="middle" fill="#F39C12" font-size="12" font-weight="bold">🔒 AES-256 Encryption</text>
+  <text x="610" y="798" text-anchor="middle" fill="#FDEBD0" font-size="10">At Rest + TLS 1.3 In Transit</text>
+
+  <!-- Audit -->
+  <rect x="730" y="755" width="200" height="60" rx="10" fill="#1a3a5c" stroke="#27AE60" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="830" y="780" text-anchor="middle" fill="#27AE60" font-size="12" font-weight="bold">Audit Trail</text>
+  <text x="830" y="798" text-anchor="middle" fill="#D5F5E3" font-size="10">Compliance | PFRDA Norms</text>
+
+  <!-- Consent -->
+  <rect x="950" y="755" width="180" height="60" rx="10" fill="#1a3a5c" stroke="#8E44AD" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="1040" y="780" text-anchor="middle" fill="#8E44AD" font-size="12" font-weight="bold">Consent Manager</text>
+  <text x="1040" y="798" text-anchor="middle" fill="#D7BDE2" font-size="10">Granular Permissions</text>
+
+  <!-- User Journey Flow at bottom -->
+  <text x="600" y="855" text-anchor="middle" fill="#5DADE2" font-size="11" font-weight="bold" letter-spacing="2">USER JOURNEY: 8 STEPS IN UNDER 3 MINUTES</text>
+  <text x="600" y="875" text-anchor="middle" fill="#7FB3D8" font-size="10">Language → KYC → Auto-Fill → Plan Selection → Nominee → Bank/UPI → E-Sign → PRAN Generated ✓</text>
+
+  <!-- PFRDA Badge -->
+  <rect x="1050" y="25" width="120" height="45" rx="8" fill="none" stroke="#F39C12" stroke-width="1.5"/>
+  <text x="1110" y="45" text-anchor="middle" fill="#F39C12" font-size="9" font-weight="bold">PFRDA COMPLIANT</text>
+  <text x="1110" y="60" text-anchor="middle" fill="#FDEBD0" font-size="8">KYC/AML/CFT</text>
+</svg>
